@@ -1,0 +1,59 @@
+# =============================================================================
+# .gitignore — drought-nutrition-mediation
+#
+# Raw and processed data cannot be shared publicly.
+# Request NDMA household assessment data directly from ndma.go.ke
+# See DATA_SOURCES.md for full data documentation.
+# =============================================================================
+
+# ---- All data folders ----
+raw/
+intermediate/
+clean/
+data/
+
+# ---- Output tables and figures (reproducible from code) ----
+output/
+
+# ---- Stata data files ----
+*.dta
+*.dta.gz
+
+# ---- Stata session files ----
+*.smcl
+*.log
+*.stswp
+*.ster
+
+# ---- Messy/old folders ----
+Old Scripts/
+do/
+do_revised_oct_19_2025/5_drought_impact_analytics_sept9th_2025_cluster_ward_diff_drought_specs.do
+TEST/
+RAW-FILES/
+MODIS_processed/
+raw_modis_files/
+ndma_old_files/
+Meetings/
+Reference/
+Others/
+Meetings/
+
+# ---- R artifacts (from related R project in same folder) ----
+.RData
+.Rhistory
+.Rproj.user/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Shapefiles ----
+*.shp
+*.dbf
+*.shx
+*.sbn
+*.sbx
+*.prj
+*.cpg
+*.qpj
